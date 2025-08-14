@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro Neon</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="titulo">Formulario Neon</h1>
+    <form id="formulario" action="registro.php" method="POST">
+      <input type="text" name="nombre" placeholder="Nombre completo" required>
+      <input type="email" name="email" placeholder="Correo electrónico" required>
+      <input type="tel" name="telefono" placeholder="Teléfono">
+      <input type="text" name="direccion" placeholder="Dirección" required>
+      <input type="number" name="monto" placeholder="Monto a pagar" step="0.01" required>
+      <textarea name="descripcion" placeholder="Descripción del pago" rows="3"></textarea>
+      <button type="submit">Registrar</button>
+    </form>
+    <div id="mensaje"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
